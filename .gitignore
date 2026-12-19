@@ -5,3 +5,4 @@ teams.local.js
 __pycache__/
 *.local.html
 *.local.py
+demo.local/
