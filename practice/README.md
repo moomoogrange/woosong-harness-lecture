@@ -11,6 +11,8 @@ Do you have Claude Code? Use [Workshop with Claude Code](claude-code.md) for wor
 
 More: [Tools and GitHub links](tools.md) · [Demo: one address, one building card](demo-address.md)
 
+**Start here:** [Practice page](https://woosong-agent-lab.vercel.app). Copy, open a new chat, paste.
+
 ## Timetable
 
 | Time | What to do |
@@ -125,6 +127,8 @@ Rules
 - Don't invent reviews or numbers.
 
 Joseph is the farmer. Your team has three questions. What would help most?
+
+**Customer cards:** [ten imagined customers](mission-b/customers.md) and [300 more people](mission-b/customers-300.csv). Computer-made, not real. Pick one person and plan for them.
 
 **1 · Customer Finder (Owner)**
 
