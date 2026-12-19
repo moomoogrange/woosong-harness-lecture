@@ -30,7 +30,7 @@ Use archhub. The address is 강원특별자치도 동해시 천곡동 361-1. Fin
 Open building-card.html for me.
 ```
 
-This is the card we got on December 19, 2026: [demo-building-card.html](demo-building-card.html). Yours may look different.
+This is our first card, from December 19, 2026, **before the check**: [demo-building-card.html](demo-building-card.html). Yours may look different.
 
 The tool needs the lot number address (동 + number). If you only have a street address, look it up at [juso.go.kr](https://www.juso.go.kr).
 
@@ -39,6 +39,8 @@ The tool needs the lot number address (동 + number). If you only have a street 
 ```
 Use a new subagent as a checker. It asks archhub again and compares every number in building-card.html. Don't fix anything. Tell us what doesn't match, and where two records disagree.
 ```
+
+In our test the checker took about two minutes. It found permits missing from the first card, and places where two records disagree.
 
 Look at the floor area. On December 19, 2026 the building register said 3,898.85 m², but the 2021 permit record said 48,348.79 m². The AI can find the difference. It can't decide the reason. A person asks City Hall.
 
