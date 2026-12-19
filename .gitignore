@@ -1,0 +1,7 @@
+.env*
+.DS_Store
+node_modules/
+teams.local.js
+__pycache__/
+*.local.html
+*.local.py
